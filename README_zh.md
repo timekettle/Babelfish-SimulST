@@ -12,6 +12,7 @@
 
 [![Hugging Face](https://img.shields.io/badge/Hugging%20Face-Babelfish-ffc107)](https://huggingface.co/timekettle/Babelfish-SimulST)
 [![GitHub](https://img.shields.io/badge/GitHub-Babelfish-181717?logo=github)](https://github.com/timekettle/Babelfish-SimulST)
+[![arXiv](https://img.shields.io/badge/arXiv-2611.37088-b31b1b?logo=arxiv)](https://arxiv.org/abs/2611.37088)
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue)](LICENSE)
 
 </div>
@@ -33,7 +34,7 @@
 
 ## 模型介绍
 
-**Babelfish-30B-A3B** 是一个语音到文字的同声传译模型，支持**英文 → 中文**和**中文 → 英文**两个方向：说话人的声音持续输入，模型边听边译，已经输出的译文不再修改。模型由 Qwen3-Omni-30B-A3B-Instruct 流式微调得到（MoE 结构，每个 token 约激活 3B 参数），方法与训练细节见技术报告（链接待补）。
+**Babelfish-30B-A3B** 是一个语音到文字的同声传译模型，支持**英文 → 中文**和**中文 → 英文**两个方向：说话人的声音持续输入，模型边听边译，已经输出的译文不再修改。模型由 Qwen3-Omni-30B-A3B-Instruct 流式微调得到（MoE 结构，每个 token 约激活 3B 参数），方法与训练细节见[技术报告](https://arxiv.org/abs/2611.37088)。
 
 本仓库开源：
 
@@ -45,7 +46,7 @@
 
 ## 新闻
 
-- **2026.11.XX｜发布**：Babelfish-30B-A3B 及其 FP8、GGUF 量化版发布，推理与部署代码同步开源；技术报告（链接待补）。
+- **2026.11.30｜发布**：Babelfish-30B-A3B 及其 FP8、GGUF 量化版发布，推理与部署代码与[技术报告](https://arxiv.org/abs/2611.37088)同步公开。
 
 ## 效果
 
@@ -270,10 +271,13 @@ python -m simulst.eval.score_sentences outputs/fleurs
 
 ```bibtex
 @misc{babelfish2026,
-  title  = {Babelfish: Low-Latency Streaming Simultaneous Speech Translation between English and Chinese},
-  author = {Shiyang Deng and Nanjie Li and Haihua Xu and Wei Shi and Hao Huang},
-  year   = {2026},
-  url    = {https://github.com/timekettle/Babelfish-SimulST}
+  title         = {Babelfish: Balancing Quality and Latency in SimulST},
+  author        = {Shiyang Deng and Nanjie Li and Haihua Xu and Wei Shi and Hao Huang},
+  year          = {2026},
+  eprint        = {2611.37088},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CL},
+  url           = {https://arxiv.org/abs/2611.37088}
 }
 ```
 
