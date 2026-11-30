@@ -1,7 +1,11 @@
 [English](README.md) | **简体中文**
 
 <p align="center">
-  <img src="assets/timekettle_logo.png" alt="Timekettle" width="220" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/timekettle_logo_zh_dark.png" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/timekettle_logo_zh.png" />
+    <img src="assets/timekettle_logo_zh.png" alt="Timekettle 时空壶" width="220" />
+  </picture>
 </p>
 
 <h1 align="center">Babelfish</h1>
