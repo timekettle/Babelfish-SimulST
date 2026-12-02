@@ -17,6 +17,7 @@
 [![Hugging Face](https://img.shields.io/badge/Hugging%20Face-Babelfish-ffc107)](https://huggingface.co/timekettle/Babelfish-SimulST)
 [![GitHub](https://img.shields.io/badge/GitHub-Babelfish-181717?logo=github)](https://github.com/timekettle/Babelfish-SimulST)
 [![arXiv](https://img.shields.io/badge/arXiv-2611.37088-b31b1b?logo=arxiv)](https://arxiv.org/abs/2611.37088)
+[![Demo](https://img.shields.io/badge/Demo-HF%20Space-2ea44f?logo=huggingface&logoColor=white)](https://huggingface.co/spaces/timekettle/babelfish-simulst)
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue)](LICENSE)
 
 </div>
@@ -38,7 +39,7 @@
 
 ## Introduction
 
-**Babelfish-30B-A3B** is a speech-to-text simultaneous interpretation model for **English → Chinese** and **Chinese → English**: speech streams in, the model translates while listening, and text that has been output is never revised. It is fine-tuned for streaming from Qwen3-Omni-30B-A3B-Instruct (mixture of experts, about 3B parameters active per token); see the [technical report](https://arxiv.org/abs/2611.37088) for the method and training details.
+**Babelfish-30B-A3B** is a speech-to-text simultaneous interpretation model for **English → Chinese** and **Chinese → English**: speech streams in, the model translates while listening, and text that has been output is never revised. It is fine-tuned for streaming from Qwen3-Omni-30B-A3B-Instruct (mixture of experts, about 3B parameters active per token); see the [technical report](https://arxiv.org/abs/2611.37088) for the method and training details, or try the live demo on [Hugging Face Space](https://huggingface.co/spaces/timekettle/babelfish-simulst).
 
 This repository releases:
 
@@ -50,6 +51,7 @@ Training code and training-data construction are not released at this time.
 
 ## News
 
+- **2026.12.02 | Online Demo**: Live interactive demo is now available on [Hugging Face Space](https://huggingface.co/spaces/timekettle/babelfish-simulst).
 - **2026.11.30 | Release**: Babelfish-30B-A3B with FP8 and GGUF versions, inference and deployment code, and the [technical report](https://arxiv.org/abs/2611.37088).
 
 ## Results
